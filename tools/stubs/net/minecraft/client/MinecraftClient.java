@@ -1,0 +1,1 @@
+package net.minecraft.client; public class MinecraftClient { private static final MinecraftClient I = new MinecraftClient(); public Object currentScreen; public static MinecraftClient getInstance() { return I; } public Object getWindow() { return null; } }

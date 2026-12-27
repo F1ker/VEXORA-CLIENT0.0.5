@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "vexora",
+  "version": "${version}",
+  "name": "VEXORA CLIENT",
+  "description": "VEXORA 0.0.5 Redesign: refreshed HUD and client-side custom fog",
+  "authors": [
+    "VEXORA Team"
+  ],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "icon": "assets/vexora/textures/icon/logo.png",
+  "mixins": ["vexora.mixins.json"],
+  "entrypoints": {
+    "client": [
+      "vexora.VexoraClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
